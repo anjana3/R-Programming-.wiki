@@ -13,3 +13,11 @@
 **(dean atalli shiny tutorails for every one ******)**
 
 > https://deanattali.com/blog/building-shiny-apps-tutorial/
+
+**(shiny app all elements together****)**
+
+> https://shiny.rstudio.com/tutorial/
+
+`(for buttons to upload and load the dataset or data)`
+
+> https://www.listendata.com/2018/02/shiny-tutorial-r.html
