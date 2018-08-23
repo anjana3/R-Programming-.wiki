@@ -6,6 +6,6 @@
 
 > https://datascience-enthusiast.com/R/shiny_ML.html
 
-(given example to build the ml model **to** run in shiny )
+**(given example to build the ml model **to** run in shiny*** )**
 
 > https://www.linkedin.com/pulse/easy-5-steps-build-your-shiny-app-interact-ml-models-decision-charpy/
