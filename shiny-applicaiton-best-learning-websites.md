@@ -21,3 +21,7 @@
 `(for buttons to upload and load the dataset or data)`
 
 > https://www.listendata.com/2018/02/shiny-tutorial-r.html
+
+**predicting a simple problem with shiny **and  how do we deploy into the r studio and shiny **
+
+> https://www.analyticsvidhya.com/blog/2016/10/creating-interactive-data-visualization-using-shiny-app-in-r-with-examples/
