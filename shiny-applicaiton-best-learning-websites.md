@@ -9,3 +9,7 @@
 **(given example to build the ml model **to** run in shiny*** )**
 
 > https://www.linkedin.com/pulse/easy-5-steps-build-your-shiny-app-interact-ml-models-decision-charpy/
+
+**(dean atalli shiny tutorails for every one ******)**
+
+> https://deanattali.com/blog/building-shiny-apps-tutorial/
