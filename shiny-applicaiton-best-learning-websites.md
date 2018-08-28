@@ -40,6 +40,6 @@
 
 > https://rstudio.github.io/shinydashboard/structure.html
 
-**(best guide for layouts and server page )**
+**(best guide for layouts and server page (best for starting )**
 
 > https://bookdown.org/weicheng/shinyTutorial/server.html
