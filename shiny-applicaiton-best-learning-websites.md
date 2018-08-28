@@ -39,3 +39,7 @@
 **(create shiny dashboard all components***)**
 
 > https://rstudio.github.io/shinydashboard/structure.html
+
+**(best guide for layouts and server page )**
+
+> https://bookdown.org/weicheng/shinyTutorial/server.html
