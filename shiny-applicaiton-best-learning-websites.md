@@ -29,3 +29,5 @@
 `**(link for icons in shiny app to use)**`
 
 > https://fontawesome.com/icons?from=io
+
+> https://getbootstrap.com/docs/3.3/components/
