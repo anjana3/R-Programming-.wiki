@@ -35,3 +35,7 @@
 **`(link  for video to download the button`**
 
 > https://www.youtube.com/watch?v=Ka2pWqXS1WA
+
+**(create shiny dashboard all components***)**
+
+> https://rstudio.github.io/shinydashboard/structure.html
