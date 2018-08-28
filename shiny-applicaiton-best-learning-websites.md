@@ -25,3 +25,7 @@
 **predicting a simple problem with shiny **and  how do we deploy into the r studio and shiny **
 
 > https://www.analyticsvidhya.com/blog/2016/10/creating-interactive-data-visualization-using-shiny-app-in-r-with-examples/
+
+`**(link for icons in shiny app to use)**`
+
+> https://fontawesome.com/icons?from=io
