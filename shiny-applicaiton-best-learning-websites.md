@@ -43,3 +43,8 @@
 **(best guide for layouts and server page (best for starting )**
 
 > https://bookdown.org/weicheng/shinyTutorial/server.html
+
+
+**(best for advanced website to design any thing with this data scientist page *********)**
+
+> https://datascience-enthusiast.com/R/Rindex.html
