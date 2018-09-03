@@ -1,3 +1,7 @@
 **(this contains the checkbox group list to store the variables into a variable)**
 
 > https://gallery.shinyapps.io/012-datatables/
+
+**(code for the checkbox list for the uploaded csv file *******)**
+
+> https://community.rstudio.com/t/how-to-select-variables-using-data-table/3470/2
