@@ -9,3 +9,7 @@
 **(codes for widgets gallery*****)**
 
 > https://shiny.rstudio.com/gallery/widget-gallery.html
+
+**(plotly for visualization best all geom plots ****)**
+
+> https://plot.ly/ggplot2/
