@@ -17,3 +17,4 @@
 (how to create **select all button for checkbox group** )
 
 > https://github.com/rstudio/shiny/issues/42
+> https://stackoverflow.com/questions/24916115/select-deselect-all-button-for-shiny-variable-selection
