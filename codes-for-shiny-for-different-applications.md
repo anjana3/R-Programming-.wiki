@@ -18,3 +18,7 @@
 
 > https://github.com/rstudio/shiny/issues/42
 > https://stackoverflow.com/questions/24916115/select-deselect-all-button-for-shiny-variable-selection
+
+**(how to **create widgets** in shiny)**
+
+> https://dreamrs.github.io/shinyWidgets/index.html
