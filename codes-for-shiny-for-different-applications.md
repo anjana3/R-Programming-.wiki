@@ -13,3 +13,7 @@
 **(plotly for visualization best all geom plots ****)**
 
 > https://plot.ly/ggplot2/
+
+(how to create **select all button for checkbox group** )
+
+> https://github.com/rstudio/shiny/issues/42
