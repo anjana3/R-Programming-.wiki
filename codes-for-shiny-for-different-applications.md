@@ -26,7 +26,7 @@
 
 > https://dreamrs.github.io/shinyWidgets/index.html
 
-(shiny **tricks and tips by** **dean attlai**)
+(shiny **tricks and tips by** **dean attlai******************$$$$$**)
 
 > https://deanattali.com/blog/advanced-shiny-tips/
 
