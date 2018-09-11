@@ -16,6 +16,7 @@
 
 > https://plot.ly/ggplot2/
 
+
 (how to create **select all button for checkbox group** )
 
 > https://github.com/rstudio/shiny/issues/42
@@ -24,3 +25,8 @@
 **(how to **create widgets** in shiny)**
 
 > https://dreamrs.github.io/shinyWidgets/index.html
+
+(shiny **tricks and tips by** **dean attlai**)
+
+> https://deanattali.com/blog/advanced-shiny-tips/
+
