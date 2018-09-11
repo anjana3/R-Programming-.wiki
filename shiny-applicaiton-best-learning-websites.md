@@ -44,6 +44,10 @@
 
 > https://bookdown.org/weicheng/shinyTutorial/server.html
 
+(**best** for **shiny and r** learning )
+
+> https://github.com/daattali/awesome-R#machine-learning
+
 
 **(best for advanced website to design any thing with this data scientist page *********)**
 
