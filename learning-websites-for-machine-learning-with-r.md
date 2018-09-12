@@ -10,3 +10,7 @@
 **(video to learn basics of machine learning)**
 
 > https://www.youtube.com/watch?v=KtCwOggGwgQ
+
+(**logistic regression** detail **description** and **code** in **r**)
+
+> https://www.analyticsvidhya.com/blog/2015/11/beginners-guide-on-logistic-regression-in-r/
