@@ -15,6 +15,6 @@
 
 > https://www.analyticsvidhya.com/blog/2015/11/beginners-guide-on-logistic-regression-in-r/
 
-**(Best for all tutorials all in one)**
+**(Best for all tutorials all******** in one)**
 
 > https://data-flair.training/blogs/python-machine-learning-algorithms/
