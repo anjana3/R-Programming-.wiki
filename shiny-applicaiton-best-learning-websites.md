@@ -52,3 +52,7 @@
 **(best for advanced website to design any thing with this data scientist page *********)**
 
 > https://datascience-enthusiast.com/R/Rindex.html
+
+**(to have all statistics elements in shiny applications)**
+
+> https://srdas.github.io/MLBook/Shiny.html#the-application-program
