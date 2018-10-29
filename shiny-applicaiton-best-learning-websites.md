@@ -59,3 +59,6 @@
 
 > https://srdas.github.io/MLBook/Shiny.html#the-application-program
 
+**how to create a login page in shiny application**
+
+> https://gist.github.com/trestletech/9793754
