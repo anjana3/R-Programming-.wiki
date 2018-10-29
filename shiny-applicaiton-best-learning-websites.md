@@ -48,6 +48,8 @@
 
 > https://github.com/daattali/awesome-R#machine-learning
 
+> https://github.com/daattali/advanced-shiny
+
 
 **(best for advanced website to design any thing with this data scientist page *********)**
 
@@ -57,4 +59,3 @@
 
 > https://srdas.github.io/MLBook/Shiny.html#the-application-program
 
-> https://github.com/daattali/advanced-shiny
