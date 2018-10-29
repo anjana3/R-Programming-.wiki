@@ -56,3 +56,5 @@
 **(to have all statistics elements in shiny applications)**
 
 > https://srdas.github.io/MLBook/Shiny.html#the-application-program
+
+> https://github.com/daattali/advanced-shiny
