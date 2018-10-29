@@ -13,4 +13,7 @@ before check the libraries with
 
 > https://gist.github.com/benmarwick/5054846
 
+(How to install r-console and r studio using digital oceans)
+
+> https://www.digitalocean.com/community/tutorials/how-to-install-r-on-ubuntu-16-04-2
 
