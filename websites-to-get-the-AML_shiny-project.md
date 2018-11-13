@@ -17,3 +17,7 @@
 **(to add image recognition using the tensorflow in shiny)**
 
 > https://www.r-bloggers.com/mini-ai-app-using-tensorflow-and-shiny/
+
+**(created a account to create a website easily with wordpress.com)**
+
+> https://wordpress.com/checklist/anjananarayana.wordpress.com
