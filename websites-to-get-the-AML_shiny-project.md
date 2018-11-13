@@ -2,6 +2,6 @@
 
 > https://discuss.analyticsvidhya.com/t/data-exploration-and-machine-learning-app-using-r-shiny/16280/12
 
-**(excellent he had a column ability to reduce from the predictor variable which i have selected for target variable)**
+**(excellent he had a column ability to reduce from the predictor variable which i have selected for target variable *** it has complete code it helps to select target and predictors)**
 
 > https://www.showmeshiny.com/machlearn/
