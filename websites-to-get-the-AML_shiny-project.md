@@ -9,3 +9,7 @@
 **(Plotly for r-programming gives best and best package )**
 
 > https://plotly-book.cpsievert.me/extending-ggplotly.html
+
+**(To crate tensorflow algorithm in shiny-app)**
+
+> https://github.com/RamiKrispin/Shiny-App
