@@ -65,7 +65,7 @@
 
 > https://stackoverflow.com/questions/38558198/how-to-create-a-login-page-in-shiny
 
-**P**lotly for r-programming gives best **and best package )**
+**Plotly for r-programming gives best****and best package )**
 
 > https://plotly-book.cpsievert.me/extending-ggplotly.html
 
