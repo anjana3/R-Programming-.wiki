@@ -13,3 +13,7 @@
 **(To crate tensorflow algorithm in shiny-app)**
 
 > https://github.com/RamiKrispin/Shiny-App
+
+**(to add image recognition using the tensorflow in shiny)**
+
+> https://www.r-bloggers.com/mini-ai-app-using-tensorflow-and-shiny/
