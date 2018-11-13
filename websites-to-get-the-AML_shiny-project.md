@@ -5,3 +5,7 @@
 **(excellent he had a column ability to reduce from the predictor variable which i have selected for target variable *** it has complete code it helps to select target and predictors)**
 
 > https://www.showmeshiny.com/machlearn/
+
+**(Plotly for r-programming gives best and best package )**
+
+> https://plotly-book.cpsievert.me/extending-ggplotly.html
