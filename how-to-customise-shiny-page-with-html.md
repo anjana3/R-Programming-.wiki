@@ -3,3 +3,7 @@
 > https://www.sitepoint.com/shiny-r-and-html-merging-data-science-and-web-development/
 
 > http://stla.github.io/stlapblog/posts/rsm3Dshiny.html
+
+**(complete information how to embed the iframe r code into website and blogs)**
+
+> https://help.plot.ly/embed-graphs-in-websites/
