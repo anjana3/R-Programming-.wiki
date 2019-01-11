@@ -36,6 +36,6 @@
 
 > https://tensorflow.rstudio.com/tools/tfruns/articles/overview.html
 
-(given complete information about to save the model and predict on the unseen data)
+**(given complete information about to save the model and predict on the unseen data)**
 
 > https://machinelearningmastery.com/finalize-machine-learning-models-in-r/
