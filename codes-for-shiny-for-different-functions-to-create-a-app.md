@@ -33,3 +33,5 @@
 **(how to save the model in r and run on the test data)**
 
 > https://datascience-enthusiast.com/R/shiny_ML.html
+
+> https://tensorflow.rstudio.com/tools/tfruns/articles/overview.html
