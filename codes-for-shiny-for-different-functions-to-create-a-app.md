@@ -30,3 +30,6 @@
 
 > https://deanattali.com/blog/advanced-shiny-tips/
 
+**(how to save the model in r and run on the test data)**
+
+> https://datascience-enthusiast.com/R/shiny_ML.html
