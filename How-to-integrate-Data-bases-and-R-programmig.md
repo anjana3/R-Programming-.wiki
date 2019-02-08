@@ -12,6 +12,10 @@
 
 > https://rviews.rstudio.com/2017/09/20/dashboards-with-r-and-databases/
 
+**(how to load the mysql database into rstudio)**
+
+> https://www.r-bloggers.com/accessing-mysql-through-r/
+
 **(R: Input and output: scripts, saving and loading data (including database access)**
 
 > https://egret.psychol.cam.ac.uk/statistics/R/savingloading.html
