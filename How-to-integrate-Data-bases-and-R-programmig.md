@@ -11,3 +11,7 @@
 **(R: Input and output: scripts, saving and loading data (including database access)**
 
 > https://egret.psychol.cam.ac.uk/statistics/R/savingloading.html
+
+**(has how to create dashboards with r and databases)**
+
+> https://rviews.rstudio.com/2017/09/20/dashboards-with-r-and-databases/
