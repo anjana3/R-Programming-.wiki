@@ -12,7 +12,7 @@
 
 > https://rviews.rstudio.com/2017/09/20/dashboards-with-r-and-databases/
 
-**(how to load the mysql **(imp) database into rstudio)**
+**(how to load the mysql ***(imp) database into rstudio)**
 
 > https://www.r-bloggers.com/accessing-mysql-through-r/
 
