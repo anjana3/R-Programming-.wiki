@@ -1,4 +1,5 @@
 **(this contains the checkbox group list to store the variables into a variable)**
+> https://shiny.rstudio.com/articles/progress.html
 
 > https://community.rstudio.com/t/how-to-select-variables-using-data-table/3470/2
 
