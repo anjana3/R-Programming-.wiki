@@ -12,9 +12,13 @@
 
 > https://rviews.rstudio.com/2017/09/20/dashboards-with-r-and-databases/
 
-**(how to load the mysql database into rstudio)**
+**(how to load the mysql ***(imp) database into rstudio)**
 
 > https://www.r-bloggers.com/accessing-mysql-through-r/
+
+**(how to load the data tables in (imp***)to r dataframes)**
+
+> https://solved.stackoverflow-exchange.ml/2017/05/solved-error-when-trying-to-add-data.html?m=1
 
 **(R: Input and output: scripts, saving and loading data (including database access)**
 
