@@ -10,6 +10,10 @@
 
 > https://daattali.com/shiny/persistent-data-storage/
 
+**(how to create a shiny application with the data from mysql database)**
+
+> https://www.r-bloggers.com/creating-interactive-charts-with-r-shiny-mysql-and-anychart-js-via-template/
+
 > https://rviews.rstudio.com/2017/09/20/dashboards-with-r-and-databases/
 
 **(how to load the mysql ***(imp) database into rstudio)**
