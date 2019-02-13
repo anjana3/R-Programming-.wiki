@@ -1,4 +1,7 @@
-**to go with all widgets in shiny**
+**(How to create elegant box designs for shiny)**
+
+> https://cran.r-project.org/web/packages/shinydashboardPlus/vignettes/improved-boxes.html
+**(to go with all widgets in shiny)**
 
 > https://shiny.rstudio.com/gallery/dynamic-ui.html
 
