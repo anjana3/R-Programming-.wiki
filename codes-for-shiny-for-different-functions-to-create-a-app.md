@@ -1,3 +1,7 @@
+**to go with all widgets in shiny**
+
+> https://shiny.rstudio.com/gallery/dynamic-ui.html
+
 **(this contains the checkbox group list to store the variables into a variable)**
 > https://shiny.rstudio.com/articles/progress.html
 
