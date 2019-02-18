@@ -47,3 +47,5 @@
 **(given complete information about to save the model and predict on the unseen data)**
 
 > https://machinelearningmastery.com/finalize-machine-learning-models-in-r/
+
+> https://adminlte.io/docs/2.4/dependencies
