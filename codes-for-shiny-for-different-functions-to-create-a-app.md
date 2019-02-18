@@ -48,4 +48,8 @@
 
 > https://machinelearningmastery.com/finalize-machine-learning-models-in-r/
 
+**(for elegant graphics we can use these links)**
+
 > https://adminlte.io/docs/2.4/dependencies
+
+> https://nycdatascience.com/blog/student-works/american-beers-scraping-data-different-american-ales-cheap-lagers/
