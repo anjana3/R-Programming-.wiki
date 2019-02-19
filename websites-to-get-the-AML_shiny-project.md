@@ -4,6 +4,10 @@
 
 > https://adminlte.io/docs/2.4/dependencies
 
+**(How AML should look like)**
+
+> https://themequarry.com/category/free
+
 **he done **what i want** to do **
 
 > https://discuss.analyticsvidhya.com/t/data-exploration-and-machine-learning-app-using-r-shiny/16280/12
