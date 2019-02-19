@@ -4,7 +4,9 @@
 
 > https://adminlte.io/docs/2.4/dependencies
 
-**(How AML should look like)**
+**(How AML should look like the dashboard theme(I****MP)**
+
+> https://adminlte.io/docs/2.4/layout
 
 > https://themequarry.com/category/free
 
