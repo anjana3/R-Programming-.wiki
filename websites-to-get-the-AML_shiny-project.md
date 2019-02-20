@@ -4,6 +4,8 @@
 
 > https://adminlte.io/docs/2.4/dependencies
 
+> http://sukruerguntop.blogspot.com/2016/09/r-web-applicationshiny.html
+
 **(How AML should look like the dashboard theme(I****MP)**
 
 > https://adminlte.io/docs/2.4/layout
