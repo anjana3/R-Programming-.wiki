@@ -13,3 +13,7 @@
 **(has all functions in r programming)**
 
 > https://www.guru99.com/r-replace-missing-values.html
+
+**(How to do data manipulation using filters)**
+
+> https://www.datanovia.com/en/lessons/subset-data-frame-rows-in-r/
