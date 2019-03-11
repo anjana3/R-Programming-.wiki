@@ -13,3 +13,5 @@
 **(complete connection with postgresql and r programming)**
 
 > https://datashenanigan.wordpress.com/2015/05/18/getting-started-with-postgresql-in-r/
+
+> http://www.win-vector.com/blog/2016/02/using-postgresql-in-r/
