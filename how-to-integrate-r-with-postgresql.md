@@ -9,3 +9,7 @@
 
 > https://rdrr.io/cran/postGIStools/man/postgis_insert_update.html
 > https://rdrr.io/cran/rpostgis/man/pgInsert.html
+
+**(complete connection with postgresql and r programming)**
+
+> https://datashenanigan.wordpress.com/2015/05/18/getting-started-with-postgresql-in-r/
