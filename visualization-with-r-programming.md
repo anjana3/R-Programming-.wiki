@@ -11,3 +11,7 @@
 > https://www.highcharts.com/android/pie-drilldown
 
 > http://jkunst.com/highcharter/highcharts-api.html
+
+(How to do highcharts best for visualization)
+
+> http://jkunst.com/highcharter/hchart.html
