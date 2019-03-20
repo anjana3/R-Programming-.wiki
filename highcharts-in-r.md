@@ -1,3 +1,11 @@
+**(complete high chars webiste for ideas)**
+
+> https://www.highcharts.com/android/heatmap
+
+**(codes for highcharts how to start in r programming)**
+
+> http://jkunst.com/highcharter/index.html
+
 **(How to create drill down for 3 levels in r programming)**
 
 > https://stackoverflow.com/questions/38192825/how-to-make-3-levels-drilldown-plot-in-r-highcharter-possible-other-packages
