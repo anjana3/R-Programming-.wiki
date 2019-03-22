@@ -13,3 +13,7 @@
 **(data camp examples for highcharts with code)**
 
 > https://www.datacamp.com/community/tutorials/data-visualization-highcharter-r
+
+**(code to implement highcharter in r rprogramming)**
+
+> https://www.highcharts.com/blog/data-science/highcharts-for-r-users/
