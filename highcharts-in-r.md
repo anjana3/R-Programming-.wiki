@@ -17,3 +17,5 @@
 **(code to implement highcharter in r rprogramming)**
 
 > https://www.highcharts.com/blog/data-science/highcharts-for-r-users/
+
+> http://r-statistics.co/Top50-Ggplot2-Visualizations-MasterList-R-Code.html
