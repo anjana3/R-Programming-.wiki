@@ -2,6 +2,10 @@
 
 > https://www.highcharts.com/android/heatmap
 
+**(highcharter themes)**
+
+> http://jkunst.com/highcharter/themes.html
+
 **(highchart cheetsheet in kaggle with codes)**
 
 > https://www.kaggle.com/nulldata/beginners-guide-to-highchart-visual-in-r/code
