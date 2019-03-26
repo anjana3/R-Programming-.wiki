@@ -2,6 +2,10 @@
 
 > https://www.highcharts.com/android/heatmap
 
+**(highchart cheetsheet in kaggle with codes)**
+
+> https://www.kaggle.com/nulldata/beginners-guide-to-highchart-visual-in-r/code
+
 **(models names in highchart)**
 
 > http://highcharts.freeideas.cz/subdom/highcharts/?p=5
