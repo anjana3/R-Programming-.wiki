@@ -2,6 +2,10 @@
 
 > https://www.highcharts.com/android/heatmap
 
+**(models names in highchart)**
+
+> http://highcharts.freeideas.cz/subdom/highcharts/?p=5
+
 **(codes for highcharts how to start in r programming)**
 
 > http://jkunst.com/highcharter/index.html
