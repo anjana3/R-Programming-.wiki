@@ -19,3 +19,7 @@
 > https://www.highcharts.com/blog/data-science/highcharts-for-r-users/
 
 > http://r-statistics.co/Top50-Ggplot2-Visualizations-MasterList-R-Code.html
+
+**(how to fix highcharter with shiny in r complete code)**
+
+> https://datascienceplus.com/making-a-shiny-dashboard-using-highcharter-analyzing-inflation-rates/
