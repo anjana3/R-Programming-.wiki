@@ -2,6 +2,10 @@
 
 > https://www.highcharts.com/android/heatmap
 
+**(complete code for drilldown in highchart using data frames**
+
+> http://rpubs.com/jbkunst/highcarter-drilldown
+
 **(highcharter themes)**
 
 > http://jkunst.com/highcharter/themes.html
