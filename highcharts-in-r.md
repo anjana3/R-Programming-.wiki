@@ -41,3 +41,7 @@
 **(how to fix highcharter with shiny in r complete code)**
 
 > https://datascienceplus.com/making-a-shiny-dashboard-using-highcharter-analyzing-inflation-rates/
+
+**(how to create drilldown for treemap)**
+
+> https://www.amcharts.com/demos/drill-down-treemap/?theme=material
