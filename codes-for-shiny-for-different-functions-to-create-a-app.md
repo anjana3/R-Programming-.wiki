@@ -1,3 +1,7 @@
+**(how to add checkbox selections and modify the rows in dataframe with code in github)**
+
+> https://antoineguillot.wordpress.com/2017/03/01/three-r-shiny-tricks-to-make-your-shiny-app-shines-33-buttons-to-delete-edit-and-compare-datatable-rows/
+
 **(How to create elegant box designs for shiny)**
 
 > https://cran.r-project.org/web/packages/shinydashboardPlus/vignettes/improved-boxes.html
