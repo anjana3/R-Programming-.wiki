@@ -1,4 +1,4 @@
-**(Excellent lInk for r widgets for rshiny)**
+**(Excellent lInk for r widgets**** for rshiny)**
 
 > https://gallery.htmlwidgets.org/
 
