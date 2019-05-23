@@ -2,6 +2,10 @@
 
 > https://gallery.htmlwidgets.org/
 
+**(how to select the rows and columns in a dataframe)**
+
+> https://rstudio.github.io/DT/shiny.html
+
 **(how to add checkbox selections and modify the rows in dataframe with code in github)**
 
 > https://antoineguillot.wordpress.com/2017/03/01/three-r-shiny-tricks-to-make-your-shiny-app-shines-33-buttons-to-delete-edit-and-compare-datatable-rows/
