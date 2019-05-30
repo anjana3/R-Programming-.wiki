@@ -1,3 +1,7 @@
+**(how to create hide and show buttons)**
+
+> https://deanattali.com/shinyjs/overview#demo
+
 **(Excellent lInk for r widgets**** for rshiny)**
 
 > https://gallery.htmlwidgets.org/
