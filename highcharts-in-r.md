@@ -2,6 +2,10 @@
 
 > https://www.highcharts.com/android/heatmap
 
+**(how to create 3d highchart bar )**
+
+> https://redoakstrategic.com/rshiny3d/
+
 **(complete code for drilldown in highchart using data frames**
 
 > https://stackoverflow.com/questions/55148512/r-highcharter-dynamic-multi-level-drilldown-in-shiny
