@@ -2,6 +2,10 @@
 
 > https://deanattali.com/shinyjs/overview#demo
 
+**how to create feeback pop up messages for rshiny**
+
+> https://cran.r-project.org/web/packages/shinyFeedback/vignettes/shinyFeedback-intro.html
+
 **(Excellent lInk for r widgets**** for rshiny)**
 
 > https://gallery.htmlwidgets.org/
