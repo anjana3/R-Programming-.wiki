@@ -1,3 +1,7 @@
+**(how to create stylish loading buttons with shiny package)**
+
+> https://github.com/emitanaka/shinycustomloader
+
 **(how to create hide and show buttons)**
 
 > https://deanattali.com/shinyjs/overview#demo
