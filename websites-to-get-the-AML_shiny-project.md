@@ -6,6 +6,10 @@
 
 > http://sukruerguntop.blogspot.com/2016/09/r-web-applicationshiny.html
 
+**(link for data preprocessing)**
+
+> https://www.xenonstack.com/blog/preparation-wrangling-machine-learning-deep/
+
 **(How AML should look like the dashboard theme(I****MP)**
 
 > https://adminlte.io/docs/2.4/layout
