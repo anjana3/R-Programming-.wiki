@@ -10,6 +10,10 @@
 
 > https://www.xenonstack.com/blog/preparation-wrangling-machine-learning-deep/
 
+**(Best things for aml project loading results analysis)**
+
+> https://github.com/daattali/advanced-shiny/tree/master/plot-spinner
+
 **(How AML should look like the dashboard theme(I****MP)**
 
 > https://adminlte.io/docs/2.4/layout
