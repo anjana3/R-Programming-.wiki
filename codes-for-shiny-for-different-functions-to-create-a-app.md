@@ -8,6 +8,10 @@
 
 **(how to create hide and show buttons)**
 
+**(how to get the row numbers)**
+
+> https://yihui.shinyapps.io/DT-rows/
+
 > https://deanattali.com/shinyjs/overview#demo
 
 **how to create feeback pop up messages for rshiny**
