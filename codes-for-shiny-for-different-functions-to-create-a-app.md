@@ -2,6 +2,10 @@
 
 > https://github.com/emitanaka/shinycustomloader
 
+**(HOW TO DOWNLOAD A PLOT)**
+
+> https://ildiczeller.com/2018/02/11/downloadable-ggplots-in-shiny/
+
 **(how to create hide and show buttons)**
 
 > https://deanattali.com/shinyjs/overview#demo
