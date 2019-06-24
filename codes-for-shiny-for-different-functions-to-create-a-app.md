@@ -4,6 +4,10 @@
 
 **(HOW TO DOWNLOAD A PLOT)**
 
+**(got plot using this code)**
+
+> https://stackoverflow.com/questions/49977969/using-a-download-handler-to-save-ggplot-images-in-shiny
+
 > https://ildiczeller.com/2018/02/11/downloadable-ggplots-in-shiny/
 
 **(how to create hide and show buttons)**
