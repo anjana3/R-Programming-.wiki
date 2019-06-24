@@ -1,3 +1,7 @@
+**(how to define columns and fluid rows in r shiny application)**
+
+> https://www.codementor.io/packt/producing-layout-in-rows-and-columns-with-shiny-qcjj8szq0
+
 **(how to create stylish loading buttons with shiny package)**
 
 > https://github.com/emitanaka/shinycustomloader
