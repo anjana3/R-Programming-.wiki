@@ -1,3 +1,7 @@
+**(how to add download buttons by default to the data table)**
+
+> https://rstudio.github.io/DT/003-tabletools-buttons.html
+
 **(how to define columns and fluid rows in r shiny application)**
 
 > https://www.codementor.io/packt/producing-layout-in-rows-and-columns-with-shiny-qcjj8szq0
