@@ -10,3 +10,7 @@
 **(conditions in r how to write it arithmetic operations)**
 
 > https://www.datamentor.io/r-programming/operator/
+
+**(how to write if conditions)**
+
+> https://www.tutorialgateway.org/nested-if-else-in-r/
