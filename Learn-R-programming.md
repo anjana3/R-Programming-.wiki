@@ -2,6 +2,10 @@
 
 > https://www.educba.com/r-studio-function/
 
+**(Code properties for R programming  about how to write a code in R)**
+
+> https://google.github.io/styleguide/Rguide.xml
+
 **(tutorial for r-programming)**
 
 > https://www.tutorialspoint.com/r/index.htm
