@@ -1,3 +1,7 @@
+**how to get the data from filtering the calender from dropdown **
+
+> https://stackoverflow.com/questions/49848841/filtering-by-date-in-shiny
+
 **(how to add download buttons by default to the data table)**
 
 > https://rstudio.github.io/DT/003-tabletools-buttons.html
