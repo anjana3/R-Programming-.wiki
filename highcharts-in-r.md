@@ -1,5 +1,7 @@
 **(complete high chars webiste for ideas)**
 
+> https://ox-it.github.io/OxfordIDN_htmlwidgets/charts/StackedBarCharts/
+
 > https://www.highcharts.com/android/heatmap
 
 **(how to create 3d highchart bar )**
