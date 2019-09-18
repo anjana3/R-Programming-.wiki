@@ -1,5 +1,7 @@
 **(try to follow this for my AML_PROJECT(I****MP)**
 
+> https://divadnojnarg.github.io/blog/awesomedashboards/
+
 > https://wikitech.wikimedia.org/wiki/Building_a_Shiny_Dashboard
 
 > https://adminlte.io/docs/2.4/dependencies
