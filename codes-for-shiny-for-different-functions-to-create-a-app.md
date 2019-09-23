@@ -1,3 +1,7 @@
+**Tutorial to know the CSS for the r shiny all basic properties for the shiny effects package**
+
+> https://learn.shayhowe.com/html-css/setting-backgrounds-and-gradients/
+
 **how to get the data from filtering the calender from dropdown **
 
 > https://stackoverflow.com/questions/49848841/filtering-by-date-in-shiny
