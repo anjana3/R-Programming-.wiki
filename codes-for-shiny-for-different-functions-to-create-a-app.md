@@ -1,3 +1,4 @@
+
 **Tutorial to know the CSS for the r shiny all basic properties for the shiny effects package**
 
 > https://learn.shayhowe.com/html-css/setting-backgrounds-and-gradients/
