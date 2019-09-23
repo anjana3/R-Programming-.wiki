@@ -1,8 +1,10 @@
-> Shiny effects
+** Shiny effects**
 
 **(Full page package gives the paging scrolling effects to the shiny)**
 
 **https://shiny.john-coene.com/multiScroll/#grid**
+
+** https://github.com/Rinterface/fullPage**
 
 
 **(try to follow this for my AML_PROJECT(I****MP)**
