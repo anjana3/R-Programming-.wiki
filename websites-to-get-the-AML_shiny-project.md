@@ -1,3 +1,10 @@
+> Shiny effects
+
+**(Full page package gives the paging scrolling effects to the shiny)**
+
+**https://shiny.john-coene.com/multiScroll/#grid**
+
+
 **(try to follow this for my AML_PROJECT(I****MP)**
 
 > https://divadnojnarg.github.io/blog/awesomedashboards/
