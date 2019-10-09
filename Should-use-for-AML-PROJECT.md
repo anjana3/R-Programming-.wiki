@@ -9,3 +9,5 @@
 **(integrate boxes and tab panles with HTML**
 
 > https://rstudio.github.io/shinydashboard/structure.html#infobox
+
+> https://www.freecodecamp.org/news/build-your-first-web-app-dashboard-using-shiny-and-r-ec433c9f3f6c/
