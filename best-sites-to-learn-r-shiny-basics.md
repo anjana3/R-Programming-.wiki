@@ -5,3 +5,7 @@
 **(How to get the header and different boxes and sidebars)**
 
 > https://rstudio.github.io/shinydashboard/structure.html#infobox
+
+**(How to define call modules in r shiny using ui and server.R)**
+
+> https://shiny.rstudio.com/articles/modules.html
