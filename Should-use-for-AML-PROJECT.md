@@ -6,8 +6,8 @@
 
 > https://divadnojnarg.github.io/images/adminLTE2_dashboard.png
 
-**(integrate boxes and tab panles with HTML**
+**(integrate boxes and tab panels with HTML**
 
 > https://rstudio.github.io/shinydashboard/structure.html#infobox
 
-> https://www.freecodecamp.org/news/build-your-first-web-app-dashboard-using-shiny-and-r-ec433c9f3f6c/
+> https://cran.r-project.org/web/packages/shinydashboardPlus/vignettes/improved-boxes.html
