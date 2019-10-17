@@ -2,6 +2,7 @@
 **How to create login page for rshiny application**
 
 > https://www.r-craft.org/r-news/how-to-build-login-page-in-r-shiny-app/
+> https://shiny.rstudio.com/gallery/authentication-and-database.html
 
 **Tutorial to know the CSS for the r shiny all basic properties for the shiny effects package**
 
