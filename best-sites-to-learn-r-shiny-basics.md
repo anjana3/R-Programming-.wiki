@@ -1,3 +1,7 @@
 **(excellent tutorial with all elements which are useful for the rshiny)**
 
 > https://s3.amazonaws.com/assets.datacamp.com/production/course_4850/slides/Chapter4.pdf
+
+**(How to get the header and different boxes and sidebars)**
+
+> https://rstudio.github.io/shinydashboard/structure.html#infobox
