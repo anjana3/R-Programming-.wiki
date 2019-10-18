@@ -9,3 +9,7 @@
 **(How to define call modules in r shiny using ui and server.R)**
 
 > https://shiny.rstudio.com/articles/modules.html
+
+**(Example of shiny call module)**
+
+> http://shiny.rstudio.com/gallery/module-example.html
