@@ -8,3 +8,6 @@
 
 > http://r-statistics.co/Top50-Ggplot2-Visualizations-MasterList-R-Code.html
 
+**(Complete rules for data to create ggplot2)**
+
+> http://www.sthda.com/english/wiki/be-awesome-in-ggplot2-a-practical-guide-to-be-highly-effective-r-software-and-data-visualization
