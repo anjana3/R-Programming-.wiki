@@ -1,3 +1,7 @@
+**How to load the zip files and extract the zip files**
+
+> https://gist.github.com/aagarw30/2e1bf51a163f06c0b9106c7f53710b4e
+
 **How to create scroll and full pages with 3 functions.**
 
 > https://fullpage.rinterface.com
