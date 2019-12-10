@@ -5,3 +5,7 @@
 **(Document for rtf file)**
 
 > https://cran.r-project.org/web/packages/rtf/rtf.pdf
+
+**(rtf file different functions)**
+
+> https://github.com/cran/rtf/blob/master/R/rtf.R
