@@ -1,3 +1,7 @@
+**(Simple understanding of the tags explanation)**
+
+> https://shiny.rstudio.com/articles/html-tags.html
+
 **(basics to start with css and html in insert into the r programming)**
 
 > https://www.r-bloggers.com/custom-javascript-css-and-html-in-shiny/
