@@ -5,3 +5,5 @@
 **(LinK for if else conditions)**
 
 > https://beginnersbook.com/2014/01/c-if-else-statement-example/
+**(Good of r conditions)**
+> https://www.tutorialgateway.org/nested-if-else-in-r/
