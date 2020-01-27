@@ -6,6 +6,8 @@
 
 > https://beginnersbook.com/2014/01/c-if-else-statement-example/
 
+> http://www.datasciencemadesimple.com/how-to-sort-in-r/
+
 **(Good of r conditions)**
 
 > https://www.tutorialgateway.org/nested-if-else-in-r/
