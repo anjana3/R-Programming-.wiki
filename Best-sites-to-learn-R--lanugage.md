@@ -1,3 +1,7 @@
+**(ALL in one site)**
+
+> https://data-flair.training/blogs/r-tutorials-home/
+
 **(it has a basic understanding of r-programming)**
 
 > https://www.educba.com/r-studio-function/
