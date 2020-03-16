@@ -7,3 +7,9 @@
 **(How to download the markdown reports from r shiny)**
 
 > https://mastering-shiny.org/action-transfer.html
+
+**(Detail code for RMD)**
+
+> https://shiny.rstudio.com/articles/generating-reports.html
+
+> https://community.rstudio.com/t/generating-markdown-report-in-shiny/1162/12
