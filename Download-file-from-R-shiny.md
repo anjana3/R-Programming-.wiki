@@ -13,3 +13,7 @@
 > https://shiny.rstudio.com/articles/generating-reports.html
 
 > https://community.rstudio.com/t/generating-markdown-report-in-shiny/1162/12
+
+**(How to integrate the progress bar while we download the file from download button)**
+
+> https://stackoverflow.com/questions/54277922/loading-message-for-slow-downloadhandler
