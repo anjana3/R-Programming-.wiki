@@ -17,3 +17,7 @@
 **(How to integrate the progress bar while we download the file from download button)**
 
 > https://stackoverflow.com/questions/54277922/loading-message-for-slow-downloadhandler
+
+**(How to hide the download button and do observevent)**
+
+> https://community.rstudio.com/t/how-to-stop-download-in-downloadhandler/8268/2
